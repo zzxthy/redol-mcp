@@ -4,6 +4,8 @@
 [![Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-10B981)](https://redol.ai/mcp)
 [![Redol MCP connector](https://glama.ai/mcp/connectors/io.github.zzxthy/redol-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zzxthy/redol-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zzxthy-redol-mcp-fb36d6b2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zzxthy-redol-mcp-fb36d6b2)
+
 
 Remote Streamable HTTP [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server hosted by **[Redol](https://redol.ai)**.
 
